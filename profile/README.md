@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/banner.png" alt="PIC:ON 사진가–고객 매칭 플랫폼" width="100%"></p>
+
 <h1 align="center">PIC:ON · 취향이 의뢰가 되는 순간</h1>
 <p align="center">AI 의뢰서로 시작하는 사진 촬영·보정 전문가 매칭 플랫폼</p>
 
@@ -35,8 +37,10 @@ PIC:ON은 사진에 특화된 포트폴리오 탐색, 참고 이미지 기반 AI
 
 <p align="center">
   <a href="./assets/home.png"><img src="./assets/home.png" alt="홈" width="220"></a>
+  <a href="./assets/explore.png"><img src="./assets/explore.png" alt="작품 탐색" width="220"></a>
+  <a href="./assets/expert-profile.png"><img src="./assets/expert-profile.png" alt="전문가 상세" width="220"></a>
 </p>
-<p align="center">홈 · 전문가 탐색과 의뢰 시작</p>
+<p align="center">홈 · 작품 탐색 · 전문가 상세</p>
 
 ### 02. 사진 한 장으로 시작하는 AI 의뢰서
 
@@ -48,6 +52,12 @@ PIC:ON은 사진에 특화된 포트폴리오 탐색, 참고 이미지 기반 AI
 
 참고 사진은 최종 의뢰 등록의 필수 조건이 아닙니다. AI 초안 생성 기능을 이용할 때는 참고 이미지가 필요합니다.
 
+<p align="center">
+  <a href="./assets/ai-request.png"><img src="./assets/ai-request.png" alt="참고 사진 첨부" width="220"></a>
+  <a href="./assets/request-draft.png"><img src="./assets/request-draft.png" alt="AI 분석 후 자동 작성" width="220"></a>
+</p>
+<p align="center">참고 사진 첨부 · AI 분석 후 자동 작성</p>
+
 ### 03. 원하는 전문가에게 한 번에 의뢰
 
 동일한 요청을 전문가마다 반복 작성하는 대신 하나의 의뢰서를 작성하고, 원하는 전문가를 직접 선택해 전달할 수 있습니다.
@@ -56,6 +66,12 @@ PIC:ON은 사진에 특화된 포트폴리오 탐색, 참고 이미지 기반 AI
 - 보정: 요청한 보정 항목의 일치 개수를 중심으로 전문가 추천
 - 평점, 리뷰 수, 최소 가격, 대표 포트폴리오를 비교하여 전문가 선택
 - 전문가 1~5명을 선택해 의뢰를 등록하고 의뢰 탭과 마이페이지에서 내역 확인
+
+<p align="center">
+  <a href="./assets/recommendation.png"><img src="./assets/recommendation.png" alt="추천 전문가 선택" width="220"></a>
+  <a href="./assets/my-requests.png"><img src="./assets/my-requests.png" alt="나의 의뢰 내역" width="220"></a>
+</p>
+<p align="center">추천 전문가 선택 · 나의 의뢰 내역</p>
 
 ### 사용자 흐름
 
@@ -79,9 +95,11 @@ flowchart LR
 | 회원 및 온보딩 | 카카오 로그인, 관심 분야와 분위기 등록, 온보딩 프로필 이미지 업로드 |
 
 <p align="center">
+  <a href="./assets/review-summary.png"><img src="./assets/review-summary.png" alt="AI 리뷰 요약" width="220"></a>
+  <a href="./assets/contest.png"><img src="./assets/contest.png" alt="콘테스트 투표" width="220"></a>
   <a href="./assets/mypage.png"><img src="./assets/mypage.png" alt="사진 취향 및 활동 조회" width="220"></a>
 </p>
-<p align="center">마이페이지 · 사진 취향 및 활동 조회</p>
+<p align="center">AI 리뷰 요약 · 콘테스트 투표 · 사진 취향 및 활동 조회</p>
 
 > **MVP 범위:** 현재 제공하는 핵심 흐름은 의뢰 등록 및 내역 확인까지입니다. 전문가용 관리 화면, 실제 견적·예약·결제·정산의 전체 연동, 콘테스트 직접 출품 및 출품작 상세 조회, 마이페이지의 일반 프로필 정보 수정은 포함하지 않습니다.
 
@@ -156,14 +174,14 @@ flowchart LR
 
 > 피드백을 수용하는 유연함과 어려움 속에서도 끝까지 해내는 단단함을 바탕으로, 여섯 명이 함께 개발하고 성장한 프로젝트입니다.
 
-| 담당 분야 | 주요 기여 |
-| --- | --- |
-| 팀장 · PM · Backend · 통합 QA | 일정 및 협업 관리, 백엔드 기능 개발, API 계약 조율, 통합 QA 및 기능명세 정리 |
-| Backend · Infrastructure | 백엔드 설계, AWS 인프라 구성 및 배포 자동화 |
-| Frontend · Design | 서비스 UX/UI 디자인, 디자인 시스템 및 프론트엔드 화면 구현 |
-| Frontend 파트장 · 공통 설계 | 프론트엔드 구조와 의뢰 흐름 구현, API 연동 표준화, 코드 리뷰 |
-| Frontend API 연동 | 프론트엔드 기능 구현, API 연동 및 최종 안정화 |
-| AI | 이미지 분석·리뷰 요약 프롬프트 설계 및 AI 품질 검증 |
+| 팀원 | 역할 | 주요 기여 |
+| --- | --- | --- |
+| 손홍락 | 팀장 · PM · Backend | 일정 및 협업 관리, 백엔드 기능 개발, API 계약 조율, 통합 QA 및 기능명세 정리 |
+| 조성하 | Backend · Infrastructure | 백엔드 설계, AWS 인프라 구성 및 배포 자동화 |
+| 심현솔 | Frontend · Design | 서비스 UX/UI 디자인, 디자인 시스템 및 프론트엔드 화면 구현 |
+| 정태준 | Frontend 파트장 · 공통 설계 | 프론트엔드 구조와 의뢰 흐름 구현, API 연동 표준화, 코드 리뷰 |
+| 최유림 | Frontend API 연동 | 프론트엔드 기능 구현, API 연동 및 최종 안정화 |
+| 고다은 | AI | 이미지 분석·리뷰 요약 프롬프트 설계 및 AI 품질 검증 |
 
 ## Repositories
 
